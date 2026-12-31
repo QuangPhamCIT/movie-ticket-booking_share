@@ -1,0 +1,93 @@
+.my-theaters {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  gap: 24px;
+}
+
+.my-theaters section {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.my-theaters h2 {
+  margin: 0 0 16px;
+}
+
+.my-theaters ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.my-theater-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid #e9ecef;
+}
+
+.my-theater-item h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.my-theater-item h3 a {
+  color: #175b9d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.my-theater-item h3 a:hover {
+  color: #0c4074;
+}
+
+.my-theater-item p {
+  margin: 4px 0 0;
+  color: #555;
+}
+
+.my-theater-item button,
+.my-theaters-error button {
+  border: 1px solid #2177c8;
+  border-radius: 10px;
+  background: white;
+  color: #175b9d;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.my-theater-item button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.my-theaters-error {
+  color: #a32129;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.my-theater-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  .my-theater-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

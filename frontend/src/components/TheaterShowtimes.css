@@ -1,0 +1,82 @@
+.theater-showtimes-back {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #175b9d;
+  font-weight: 700;
+}
+
+.theater-showtimes h2 {
+  margin: 0 0 18px;
+}
+
+.theater-showtimes-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.theater-showtimes-list h3 {
+  margin: 0 0 12px;
+}
+
+.theater-showtimes-list h3 a {
+  color: #175b9d;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.theater-showtimes-list h3 a:hover {
+  color: #0c4074;
+}
+
+.theater-showtimes-card {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.theater-showtimes-details {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.theater-showtimes-poster {
+  flex: 0 0 120px;
+  width: 120px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.theater-showtimes-poster-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background: #e8f1fb;
+  color: #426487;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .theater-showtimes-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 400px) {
+  .theater-showtimes-card {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .theater-showtimes-poster {
+    flex-basis: 95px;
+    width: 95px;
+    height: 135px;
+  }
+}

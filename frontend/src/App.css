@@ -1,0 +1,489 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Cinema palette */
+:root {
+  --cinema-navy: #0a2445;
+  --cinema-blue: #116bc2;
+  --cinema-bright: #238ee5;
+  --cinema-border: #d7e5f4;
+  --cinema-shadow: 0 12px 32px rgba(20, 64, 112, 0.09);
+}
+
+.app-header {
+  background: linear-gradient(110deg, #081d38, #103b6a);
+  box-shadow: 0 5px 22px rgba(7, 29, 57, 0.19);
+}
+
+.app-header::before,
+.app-header::after {
+  height: 5px;
+  background: repeating-linear-gradient(90deg, transparent 0 6px, rgba(218, 241, 255, 0.8) 6px 10px, transparent 10px 16px) center / auto 2px repeat-x,
+    #238ee5;
+}
+
+.header-container {
+  min-height: 88px;
+}
+
+.logo,
+.logo:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+.logo-mark {
+  border-color: #7bd1ff;
+  color: #a9e3ff;
+}
+
+.logo-name span {
+  color: #8ed7ff;
+}
+
+.header-nav {
+  border-color: rgba(179, 223, 255, 0.25);
+}
+
+.nav-trigger {
+  width: auto;
+  margin: 0;
+  color: #f2f8ff;
+  letter-spacing: 0.02em;
+}
+
+.nav-trigger:hover,
+.nav-trigger:focus-visible,
+.nav-trigger[aria-expanded="true"] {
+  color: #8ed7ff;
+  background: transparent;
+}
+
+.nav-dropdown a {
+  border-color: #d7e5f4;
+  background: #fff;
+  color: #173c61;
+}
+
+.nav-dropdown a:first-child {
+  border-top-color: #238ee5;
+}
+
+.nav-dropdown a:hover,
+.nav-dropdown a:focus-visible {
+  color: #07599f;
+  background: #eaf5ff;
+}
+
+.book-now {
+  border-color: #b4e8ff;
+  outline-color: #238ee5;
+  border-radius: 9px;
+  background: #238ee5;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+.book-now:hover {
+  background: #0872c5;
+  outline-color: #0872c5;
+  color: #fff;
+  text-decoration: none;
+}
+
+.auth-link,
+.auth-link:hover {
+  color: #eef7ff;
+}
+
+.separator {
+  color: #9dc4e3;
+}
+
+.user-info-btn {
+  width: auto;
+  margin: 0;
+  border-color: #bed9ee;
+}
+
+.user-info-btn:hover {
+  border-color: #42a8ef;
+  background: #f1f9ff;
+}
+
+.user-avatar,
+.dropdown-header {
+  background: linear-gradient(135deg, #147fcf, #164f91);
+}
+
+.dropdown-membership strong,
+.dropdown-item:hover svg {
+  color: #1268b3;
+  stroke: #1268b3;
+}
+
+.dropdown-item.logout:hover svg {
+  stroke: #dc3545;
+}
+
+.home-container {
+  max-width: 1520px;
+  margin: 0 auto;
+}
+
+.home-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 252px;
+  overflow: hidden;
+  margin-bottom: 48px;
+  padding: 38px 56px;
+  border: 1px solid rgba(110, 195, 255, 0.26);
+  border-radius: 24px;
+  background: radial-gradient(circle at 79% 15%, rgba(59, 173, 246, 0.42), transparent 30%),
+    linear-gradient(115deg, #071c39 0%, #104b84 65%, #0c78a9 100%);
+  box-shadow: 0 18px 40px rgba(12, 57, 104, 0.18);
+  color: #fff;
+}
+
+.home-hero::after {
+  content: '';
+  position: absolute;
+  right: -80px;
+  bottom: -180px;
+  width: 440px;
+  height: 440px;
+  border: 1px solid rgba(170, 226, 255, 0.3);
+  border-radius: 50%;
+  box-shadow: 0 0 0 42px rgba(148, 218, 255, 0.05), 0 0 0 90px rgba(148, 218, 255, 0.05);
+  pointer-events: none;
+}
+
+.home-hero-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+}
+
+.home-hero-kicker,
+.home-hero-caption {
+  display: inline-block;
+  color: #a4e0ff;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+}
+
+.home-container .home-hero h1 {
+  margin: 13px 0 10px;
+  color: #fff;
+  font-size: clamp(29px, 3.2vw, 46px);
+  font-weight: 900;
+  line-height: 1.15;
+  text-align: left;
+}
+
+.home-hero p {
+  max-width: 590px;
+  margin: 0 0 23px;
+  color: #e0f1ff;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.home-hero-caption {
+  padding: 8px 13px;
+  border: 1px solid rgba(176, 229, 255, 0.35);
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.08);
+  letter-spacing: 0.08em;
+}
+
+.home-hero-art {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 160px;
+  height: 160px;
+  margin-right: 35px;
+  border: 1px solid rgba(207, 240, 255, 0.55);
+  border-radius: 50%;
+  background: rgba(7, 37, 72, 0.2);
+  box-shadow: 0 0 0 14px rgba(202, 238, 255, 0.07);
+  text-align: center;
+}
+
+.home-hero-art-icon {
+  margin-bottom: 12px;
+  color: #a9e7ff;
+  font-size: 36px;
+  line-height: 1;
+}
+
+.home-hero-art-label {
+  color: #d6f1ff;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  line-height: 1.5;
+}
+
+.carousel-title .title-text,
+.section-title .title-text {
+  background: linear-gradient(90deg, #0d477e, #168bd2);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.carousel-title::before,
+.section-title::before {
+  background: linear-gradient(180deg, #1ba5e9, #155bb8);
+}
+
+.carousel-movie-card,
+.movie-card {
+  border: 1px solid #dfeaf6;
+  border-radius: 16px;
+  box-shadow: var(--cinema-shadow);
+}
+
+.carousel-movie-card:hover,
+.movie-card:hover {
+  box-shadow: 0 16px 34px rgba(20, 75, 135, 0.18);
+}
+
+.carousel-movie-title,
+.movie-title {
+  color: #16395d;
+  font-weight: 800;
+}
+
+.carousel-genre-badge,
+.genre-badge {
+  background: #e7f3ff;
+  color: #15598f;
+  box-shadow: none;
+}
+
+.carousel-book-btn,
+.book-ticket-btn,
+.pagination-btn,
+.pagination-number.active {
+  border-radius: 10px;
+  background: linear-gradient(110deg, #116bc2, #1c95df);
+  box-shadow: 0 5px 12px rgba(17, 107, 194, 0.18);
+}
+
+.carousel-book-btn,
+.book-ticket-btn {
+  width: calc(100% - 30px);
+}
+
+.carousel-book-btn:hover,
+.book-ticket-btn:hover,
+.pagination-btn:hover:not(:disabled) {
+  background: #095da9;
+}
+
+.carousel-btn {
+  margin: 0;
+  background: #176fbb;
+}
+
+.carousel-btn:hover {
+  background: #0d5495;
+}
+
+.carousel-dot {
+  margin: 0;
+  background: #b8d3e8;
+}
+
+.carousel-dot.active,
+.carousel-dot:hover {
+  background: #167bc7;
+}
+
+.filters-container {
+  padding: 20px;
+  border: 1px solid var(--cinema-border);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: var(--cinema-shadow);
+}
+
+.filter-input,
+.filter-select {
+  border-color: #d9e7f4;
+  border-radius: 10px;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+  border-color: #238ee5;
+  box-shadow: 0 0 0 3px rgba(35, 142, 229, 0.14);
+}
+
+.pagination-number {
+  border-color: #c6dcef;
+  background: #fff;
+  color: #174e7e;
+}
+
+.pagination-number:hover {
+  border-color: #238ee5;
+  background: #eaf5ff;
+}
+
+.pagination-number.active {
+  color: #fff;
+}
+
+.pagination-ellipsis,
+.home-container .empty-state {
+  color: #526b83;
+}
+
+.booking-info,
+.seating-section,
+.booking-summary,
+.booking-summary-section,
+.payment-form-section,
+.content-card,
+.my-theaters section,
+.transactions-section,
+.login-container,
+.register-container,
+.admin-container .tab-content {
+  border: 1px solid var(--cinema-border);
+  border-radius: 16px;
+  box-shadow: var(--cinema-shadow);
+}
+
+.booking-header h1,
+.payment-header h1,
+.account-header h1,
+.admin-header h1,
+.login-container h2,
+.register-container h2 {
+  color: var(--cinema-navy);
+}
+
+.screen {
+  background: linear-gradient(100deg, #143760, #247bb5, #143760);
+  box-shadow: 0 5px 20px rgba(31, 134, 211, 0.25);
+}
+
+.admin-container {
+  background: #f2f7fd;
+}
+
+.account-container .tab-btn.active,
+.admin-container .tab-btn.active,
+.admin-container .add-btn,
+.admin-container .stat-card.highlight,
+.admin-container .revenue-bar,
+.admin-container .save-settings-btn,
+.admin-container .btn-save,
+.account-container .edit-btn,
+.wallet-balance-card {
+  background: linear-gradient(120deg, #0d5da9, #188ed8);
+  border-color: #0d6fc2;
+}
+
+.wallet-balance-card .balance-amount {
+  color: #fff;
+}
+
+.wallet-balance-card .deposit-btn {
+  color: #1268b3;
+}
+
+.my-theater-item button:hover:not(:disabled),
+.my-theaters-error button:hover {
+  background: #eaf5ff;
+  color: #104e85;
+}
+
+.account-container .tab-btn:hover {
+  border-color: #1687d1;
+  color: #126cb5;
+}
+
+.account-container .tab-btn.active:hover,
+.admin-container .tab-btn.active:hover {
+  color: #fff;
+}
+
+.booking-container .confirm-btn,
+.payment-container .submit-btn,
+.login-container form > button[type="submit"],
+.register-container form > button[type="submit"] {
+  border-radius: 10px;
+  background: #116bc2;
+}
+
+.booking-container .confirm-btn:hover:not(:disabled),
+.payment-container .submit-btn:hover:not(:disabled),
+.login-container form > button[type="submit"]:hover,
+.register-container form > button[type="submit"]:hover {
+  background: #09599f;
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    min-height: 0;
+  }
+
+  .home-hero {
+    min-height: 0;
+    padding: 30px 26px;
+    margin-bottom: 34px;
+    border-radius: 18px;
+  }
+
+  .home-hero-art {
+    flex-basis: 110px;
+    height: 110px;
+    margin: 0 0 0 22px;
+  }
+
+  .home-hero-art-icon {
+    font-size: 25px;
+    margin-bottom: 7px;
+  }
+
+  .home-hero-art-label {
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-hero {
+    padding: 28px 23px;
+  }
+
+  .home-container .home-hero h1 {
+    font-size: 29px;
+  }
+
+  .home-hero p {
+    font-size: 14px;
+  }
+
+  .home-hero-art {
+    display: none;
+  }
+}
